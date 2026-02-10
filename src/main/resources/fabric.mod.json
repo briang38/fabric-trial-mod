@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "trial-mod",
+	"version": "${version}",
+	"name": "trial-mod",
+	"description": "This is a test for my first mod. I am just making simple things to learn",
+	"authors": [
+		"Brian"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/trial-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"name.modtemp.Trialmod"
+		],
+		"client": [
+			"name.modtemp.TrialModClient"
+		]
+	},
+	"mixins": [
+		"trial-mod.mixins.json",
+		{
+			"config": "trial-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
